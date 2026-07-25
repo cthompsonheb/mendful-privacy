@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy policy for the Mendful iOS app." />
+  <title>Privacy Policy - Mendful</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --accent: #3c6866;
+      --text: #242827;
+      --muted: #68706e;
+      --surface: #f3f6f5;
+      --border: #dce3e1;
+      --background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --accent: #7fc1b8;
+        --text: #f1f4f3;
+        --muted: #aab4b1;
+        --surface: #1b211f;
+        --border: #343d3a;
+        --background: #101412;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      width: min(760px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 32px 0 80px;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { color: var(--accent); font-size: 1.2rem; font-weight: 750; }
+    .links { display: flex; gap: 18px; }
+    h1 { margin: 48px 0 4px; font-size: clamp(2rem, 8vw, 2.7rem); line-height: 1.15; }
+    h2 { margin: 2.2rem 0 0.5rem; font-size: 1.2rem; }
+    p, li { font-size: 1rem; }
+    ul { padding-left: 1.35rem; }
+    li + li { margin-top: 0.45rem; }
+    a { color: var(--accent); }
+    .meta { margin: 0 0 2.5rem; color: var(--muted); font-size: 0.92rem; }
+    .notice {
+      margin: 2rem 0;
+      padding: 18px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Primary">
+      <span class="brand">Mendful</span>
+      <span class="links">
+        <a href="./">Privacy</a>
+        <a href="support.html">Support</a>
+      </span>
+    </nav>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: July 25, 2026</p>
+
+    <p>
+      Mendful ("the app") is an iOS app for recording physical recovery
+      exercises, check-ins, appointments, milestones, and progress. This policy
+      explains what information the app handles and how it is used.
+    </p>
+
+    <div class="notice">
+      <strong>The short version:</strong> Mendful has no advertising, analytics,
+      or developer-operated account system. Your recovery data is stored on your
+      device and may sync through your private Apple iCloud account.
+    </div>
+
+    <h2>1. Information You Provide</h2>
+    <p>Mendful stores information you choose to enter, including:</p>
+    <ul>
+      <li>Recovery names, injury or surgery dates, and completion dates.</li>
+      <li>Exercise names, instructions, timers, and daily completion history.</li>
+      <li>Daily mood, pain level, tags, notes, rest days, and photos.</li>
+      <li>Appointments, descriptions, notes, dates, and milestone details.</li>
+      <li>Reminder preferences and the calendar you select for appointment sync.</li>
+    </ul>
+
+    <h2>2. Apple Health</h2>
+    <p>
+      If you choose to connect Apple Health, Mendful requests read-only access
+      to step count, walking speed, and walking asymmetry. These metrics are
+      queried from HealthKit to display trends in the app. Mendful does not write
+      HealthKit data in release builds, use HealthKit data for advertising, or
+      send it to the developer. You can change Health access at any time in
+      iPhone Settings or the Health app.
+    </p>
+
+    <h2>3. Storage and iCloud Sync</h2>
+    <p>
+      Recovery data is stored locally using Apple's SwiftData framework. When
+      iCloud is available, the app uses Apple's CloudKit service to sync that
+      data through the private database associated with your iCloud account.
+      This can make your data available on your other devices signed in to the
+      same Apple account. If CloudKit is unavailable, the app continues using
+      local storage.
+    </p>
+    <p>
+      A limited summary of today's exercises and streak is stored in an Apple
+      App Group so the Mendful home-screen widget can display it. Mendful does
+      not operate an independent server and does not receive your recovery data.
+      Apple's handling of iCloud and Health data is governed by
+      <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.
+    </p>
+
+    <h2>4. Calendar, Photos, and Notifications</h2>
+    <ul>
+      <li>
+        <strong>Calendar:</strong> If authorized, Mendful adds appointments to
+        the calendar you select. That calendar may sync through Apple or another
+        calendar provider according to your settings. Removing a synced
+        appointment in Mendful also requests removal of its calendar event.
+      </li>
+      <li>
+        <strong>Photos:</strong> Mendful receives only the photos you select for
+        a daily log or milestone. Selected photos become part of your recovery
+        data and may sync through your private CloudKit database.
+      </li>
+      <li>
+        <strong>Notifications:</strong> Exercise and milestone reminders are
+        scheduled using Apple's local notification system. Mendful does not use
+        a third-party messaging or marketing service.
+      </li>
+    </ul>
+
+    <h2>5. How Information Is Used</h2>
+    <p>The app uses your information only to provide features you request:</p>
+    <ul>
+      <li>Display your daily plan, history, streak, and recovery trends.</li>
+      <li>Show walking metrics and user-entered check-in trends.</li>
+      <li>Schedule reminders and create calendar events.</li>
+      <li>Sync your recovery data between your Apple devices.</li>
+    </ul>
+    <p>
+      Mendful does not sell personal information, serve advertising, track you
+      across apps or websites, or share recovery information with data brokers.
+    </p>
+
+    <h2>6. Permissions and Your Choices</h2>
+    <p>
+      Health, Calendar, Photos, and notification access are optional. You can
+      decline access and continue using the app's other features. You can review
+      or revoke permissions in iPhone Settings at any time.
+    </p>
+
+    <h2>7. Retention and Deletion</h2>
+    <p>
+      Your recovery data remains until you delete it. You can delete individual
+      appointments, milestones, and photos in the app. To delete a recovery and
+      its exercises, daily logs, appointments, milestones, and photos, open
+      Settings, find the recovery under Recoveries, and swipe left to delete it.
+      Deletions are saved locally and submitted to CloudKit for synchronization.
+    </p>
+    <p>
+      Mendful reads Apple Health data but does not delete the underlying samples
+      from the Health app. Uninstalling Mendful removes local app data but may
+      not remove data already stored in your private iCloud database.
+    </p>
+
+    <h2>8. Data Security</h2>
+    <p>
+      Mendful relies on Apple's device security, app sandboxing, HealthKit
+      protections, and CloudKit infrastructure. No method of electronic storage
+      is guaranteed to be completely secure, but the app limits access and data
+      handling to what is needed for its features.
+    </p>
+
+    <h2>9. Children's Privacy</h2>
+    <p>
+      Mendful is not directed to children under 13, and the developer does not
+      knowingly collect personal information from children under 13.
+    </p>
+
+    <h2>10. Changes to This Policy</h2>
+    <p>
+      This policy may be updated as Mendful changes. The date at the top of this
+      page will identify the latest revision.
+    </p>
+
+    <h2>11. Contact</h2>
+    <p>
+      For privacy questions or data concerns, contact
+      <a href="mailto:mendfulapp@gmail.com">mendfulapp@gmail.com</a>.
+    </p>
+
+    <footer>&copy; 2026 Mendful</footer>
+  </main>
+</body>
+</html>

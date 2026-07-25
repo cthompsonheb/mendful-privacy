@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Support and frequently asked questions for the Mendful iOS app." />
+  <title>Support - Mendful</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --accent: #3c6866;
+      --text: #242827;
+      --muted: #68706e;
+      --surface: #f3f6f5;
+      --border: #dce3e1;
+      --background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --accent: #7fc1b8;
+        --text: #f1f4f3;
+        --muted: #aab4b1;
+        --surface: #1b211f;
+        --border: #343d3a;
+        --background: #101412;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      width: min(760px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 32px 0 80px;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { color: var(--accent); font-size: 1.2rem; font-weight: 750; }
+    .links { display: flex; gap: 18px; }
+    h1 { margin: 48px 0 4px; font-size: clamp(2rem, 8vw, 2.7rem); line-height: 1.15; }
+    h2 { margin: 2.2rem 0 0.5rem; font-size: 1.2rem; }
+    p, li { font-size: 1rem; }
+    a { color: var(--accent); }
+    .meta { margin: 0 0 2.5rem; color: var(--muted); font-size: 0.92rem; }
+    .notice, .contact {
+      margin: 2rem 0;
+      padding: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .contact a { font-weight: 700; }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Primary">
+      <span class="brand">Mendful</span>
+      <span class="links">
+        <a href="./">Privacy</a>
+        <a href="support.html">Support</a>
+      </span>
+    </nav>
+
+    <h1>Support</h1>
+    <p class="meta">Mendful for iPhone and iPad</p>
+
+    <p>
+      Need help with Mendful or have feedback about the app? Review the common
+      questions below or contact support.
+    </p>
+
+    <div class="notice">
+      <strong>Medical notice:</strong> Mendful is a personal recordkeeping and
+      planning tool. It does not provide medical advice, diagnosis, treatment,
+      or emergency services. Follow the instructions of your qualified
+      healthcare professionals. If you may be experiencing a medical emergency,
+      contact local emergency services.
+    </div>
+
+    <h2>Can I use Mendful before physical therapy starts?</h2>
+    <p>
+      Yes. You can record pain, mood, notes, photos, appointments, and milestones
+      before you have an exercise program. Exercise adherence begins when you add
+      your first exercise, so earlier days remain untracked.
+    </p>
+
+    <h2>How do I add, edit, or reorder exercises?</h2>
+    <p>
+      On Today, tap <strong>Add exercises</strong> when your program is empty.
+      Once exercises exist, tap the edit icon beside Exercises. You can add,
+      edit, reorder, retire, or restore exercises from that screen. Retiring an
+      exercise preserves its historical completion data.
+    </p>
+
+    <h2>Why is a day gray, green, indigo, or red?</h2>
+    <p>
+      Gray days are not tracked, green days are complete, indigo days are marked
+      as rest days, and red days are tracked days that were not completed. Tap a
+      past day in Progress to review or edit its status and check-in.
+    </p>
+
+    <h2>How do reminders work?</h2>
+    <p>
+      Exercise reminders begin at the time selected in Settings and repeat at
+      your chosen interval until the day is complete or the quiet-hour cutoff is
+      reached. No exercise reminders are scheduled when there is no active
+      exercise program. Notification access can be changed in iPhone Settings.
+    </p>
+
+    <h2>What does connecting Apple Health do?</h2>
+    <p>
+      With your permission, Mendful reads step count, walking speed, and walking
+      asymmetry to show trends in Progress. Access is read-only in release
+      builds. You can review or revoke Mendful's access in the Health app or
+      iPhone Settings.
+    </p>
+
+    <h2>How does calendar sync work?</h2>
+    <p>
+      In Mendful Settings, choose an appointment calendar. Appointments can then
+      be added to that calendar. A green calendar icon indicates that the
+      appointment has a linked calendar event. Calendar access can be changed in
+      iPhone Settings.
+    </p>
+
+    <h2>Does my data sync to another device?</h2>
+    <p>
+      When iCloud and CloudKit are available, Mendful syncs recovery data through
+      the private database associated with your Apple account. Use the same Apple
+      account on each device and allow time for iCloud synchronization. The app
+      falls back to local storage if CloudKit is unavailable.
+    </p>
+
+    <h2>How do I delete a recovery?</h2>
+    <p>
+      Open Settings and find the recovery under <strong>Recoveries</strong>.
+      Swipe left, tap <strong>Delete</strong>, and confirm. This removes its
+      exercises, logs, appointments, milestones, and photos and cannot be undone.
+    </p>
+
+    <h2>I found a bug or have a feature request.</h2>
+    <p>
+      Include your iOS version, Mendful build number, and a short description of
+      what happened. Screenshots are useful when they do not contain information
+      you prefer to keep private.
+    </p>
+
+    <div class="contact">
+      <strong>Contact Mendful Support</strong><br /><br />
+      Email <a href="mailto:mendfulapp@gmail.com">mendfulapp@gmail.com</a>.
+    </div>
+
+    <footer>&copy; 2026 Mendful</footer>
+  </main>
+</body>
+</html>
